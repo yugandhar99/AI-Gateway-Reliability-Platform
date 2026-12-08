@@ -1,6 +1,6 @@
 {
   "uid": "ai-gateway",
-  "title": "AI Gateway Reliability",
+  "title": "AI Gateway Reliability", 
   "schemaVersion": 39,
   "version": 3,
   "refresh": "15s",
