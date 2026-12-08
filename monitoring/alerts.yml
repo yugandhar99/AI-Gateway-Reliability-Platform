@@ -1,5 +1,5 @@
 groups:
-  - name: gateway 
+  - name: gateway
     rules:
       - alert: GatewayDown
         expr: up{job="ai-gateway"} == 0
